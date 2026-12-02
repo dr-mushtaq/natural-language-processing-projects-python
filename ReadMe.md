@@ -612,10 +612,11 @@ This course dives deep into sequence modeling techniques for Natural Language Pr
  |**🌐4-RL approaches (PPO and variants)**| |[![Colab icon](https://img.shields.io/badge/Colab-Open-blue.svg?logo=colab&logoColor=white)](https://github.com/hussain0048/Natural-language-processing/blob/main/Natural_Language_Processing.ipynb)|---|
  |**🌐5-DPO**| |[![Colab icon](https://img.shields.io/badge/Colab-Open-blue.svg?logo=colab&logoColor=white)](https://github.com/hussain0048/Natural-language-processing/blob/main/Natural_Language_Processing.ipynb)|---|
  
-  ### Week 3-[**📚Chapter4:Alignment**]()
+  ### Week 4-[**📚Chapter4:Alignment-Reinforcement learning from human feedback**]()
  | Topic Name/Tutorial | Video | Code |Note|Extra Resources|
  |---|---|---|---|---|
  |**🌐1-RLHF**| |[![Colab icon](https://img.shields.io/badge/Colab-Open-blue.svg?logo=colab&logoColor=white)](https://github.com/hussain0048/Natural-language-processing/blob/main/Natural_Language_Processing.ipynb)|---|---| 
+ |**✅1-Aligning models with human values**| [1](https://drive.google.com/file/d/1RrmGHX7QQmptIcanNPlNIAXNVoUtDTFP/view?usp=sharing)[-2](https://youtu.be/dI0yXuZSi78?si=pCdbkGav1nm0739V) |[![Colab icon](https://img.shields.io/badge/Colab-Open-blue.svg?logo=colab&logoColor=white)](https://github.com/hussain0048/Computer-Vision-/blob/main/Introduction_to_Computer_Vision.ipynb)|[Note](https://coursesteach.com/mod/page/view.php?id=10541)|[1](https://substack.com/home/post/p-190176274)|
  |**🌐1-RLAIF**| |[![Colab icon](https://img.shields.io/badge/Colab-Open-blue.svg?logo=colab&logoColor=white)](https://github.com/hussain0048/Natural-language-processing/blob/main/Natural_Language_Processing.ipynb)|---|---| 
  |**🌐1-DPO**| |[![Colab icon](https://img.shields.io/badge/Colab-Open-blue.svg?logo=colab&logoColor=white)](https://github.com/hussain0048/Natural-language-processing/blob/main/Natural_Language_Processing.ipynb)|---|---| 
  |**🌐1-ORPO**| |[![Colab icon](https://img.shields.io/badge/Colab-Open-blue.svg?logo=colab&logoColor=white)](https://github.com/hussain0048/Natural-language-processing/blob/main/Natural_Language_Processing.ipynb)|---|---| 
