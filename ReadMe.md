@@ -475,6 +475,7 @@ This course dives deep into sequence modeling techniques for Natural Language Pr
 - **[Maxime Labonne: LLM Course](https://github.com/mlabonne/llm-course)**-Free
 - **[Brev Fine-Tuning Notebooks](https://github.com/brevdev/launchables)**-Free
 - **[LLM Fine-Tuning Cheat Sheet](https://amanxai.com/2026/10/25/llm-fine-tuning-cheat-sheet/?fbclid=IwY2xjawVLzVpleHRuA2FlbQIxMQBwZG9mAWJyaWQRMTRnVVBWVjRnelhwNDQ1b29zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeR-5O-vWIJzK9JOes0Ln_csQ6BHPG2O32Z_-aSikp3J0Oa_NNbHjZkXtIj7U_aem_Uz5CwQHJCft2jo0yAbt4mg)** - FREE
+- **[zero-to-ai](https://github.com/PavanMudigonda/zero-to-ai/tree/main)** - FREE
 
 #### Github
 - **[llm-course](https://github.com/mlabonne/llm-course/tree/main)** - FREE
