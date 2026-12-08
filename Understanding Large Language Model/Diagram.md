@@ -5,3 +5,5 @@
 ![](https://github.com/dr-mushtaq/natural-language-processing-projects-python/blob/main/Understanding%20Large%20Language%20Model/Tokenization.jfif)
 
 ![](https://github.com/dr-mushtaq/natural-language-processing-projects-python/blob/main/Understanding%20Large%20Language%20Model/How%20to%20build%20LLM.gif)
+
+![](https://github.com/dr-mushtaq/natural-language-processing-projects-python/blob/main/Understanding%20Large%20Language%20Model/finetuning_methods_table.webp)
