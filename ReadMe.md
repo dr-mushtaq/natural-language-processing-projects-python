@@ -8,6 +8,8 @@ Welcome to the Natural Language Processing (NLP) Course, an open-source initiati
 
   📬 Complete Road Map [**NLP**](https://github.com/dr-mushtaq/natural-language-processing-projects-python/blob/main/NLP%20Road%20Map%202.md)
 
+  Diagrams [Diagram](https://github.com/dr-mushtaq/natural-language-processing-projects-python/blob/main/Understanding%20Large%20Language%20Model/Diagram.md)
+
  ## If you found this helpful, Please Start it to help other discover these tutorials ⭐
 
  
