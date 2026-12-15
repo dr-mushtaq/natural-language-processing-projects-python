@@ -448,6 +448,7 @@ This course dives deep into sequence modeling techniques for Natural Language Pr
 - **[Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 3 - LLM training](https://youtu.be/S3bCDcJhz4s?si=p9qNfNDL1JDFzaTA)** - FREE
 - **[Reinforcement Learning with LLMs](https://www.youtube.com/watch?v=3Vaj0Oka_t4)** - FREE
 - **[Biology of a Large Language Model](https://youtu.be/vRQs7qfIDaU?si=ykPX7eZTW1BFYXI_)** - FREE
+- **[How to Run an LLM Locally to Interact with Your Documents](https://www.freecodecamp.org/news/run-an-llm-locally-to-interact-with-your-documents/?fbclid=IwY2xjawWNw2JleHRuA2FlbQIxMABwZG9mAWJyaWQRMU9zYU5WeHN6Yzl6c2dyZGJzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfC_zLEBA15ZuIu3n0hyVhs0IDVGZh0hun-2DWh7rxQJhTi-B9eth4Kujack4_aem_fdB6cKamB9WX5GjXO6fI2Q_)** - FREE
 - **[10 Hugging Face Models Worth Knowing in 2026](https://www.kdnuggets.com/10-hugging-face-models-worth-knowing-in-2026?fbclid=IwY2xjawV_xENleHRuA2FlbQIxMQBwZG9mAXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR-FuEs8WXMZuBqeE5ofehxEn0Ed-CZUjJan_s1mvPFdBcVjygjou4QTdwQrVQ_aem_1oIrypP1gBWNwDehURkGWQ_)** - FREE
 #### Road Map 
 - **[Best LLMs cheatsheet](https://substack.com/@analyticalrohit/note/c-271591664?r=f2squ)** - FREE
