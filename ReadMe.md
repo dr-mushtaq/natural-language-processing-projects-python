@@ -381,7 +381,7 @@ This course dives deep into sequence modeling techniques for Natural Language Pr
 </details>
 
 <details> 
-<summary> <h2>📕🟡 Intermediate:Course 04 Understanding Large Language Model</h2> </summary>
+<summary> <h2>📕Course 04 Understanding Large Language Model</h2> </summary>
 
 🎯 Course Description
 
@@ -466,6 +466,7 @@ This course dives deep into sequence modeling techniques for Natural Language Pr
 - **[LLM Fine-Tuning Cheat Sheet](https://amanxai.com/2026/10/25/llm-fine-tuning-cheat-sheet/?fbclid=IwY2xjawVLzVpleHRuA2FlbQIxMQBwZG9mAWJyaWQRMTRnVVBWVjRnelhwNDQ1b29zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeR-5O-vWIJzK9JOes0Ln_csQ6BHPG2O32Z_-aSikp3J0Oa_NNbHjZkXtIj7U_aem_Uz5CwQHJCft2jo0yAbt4mg)** - FREE
 - **[Small Language Model Engineering Roadmap for 2027](https://amanxai.com/2026/11/02/small-language-model-engineering-roadmap-for-2027/?fbclid=IwY2xjawVVOgJleHRuA2FlbQIxMQBwZG9mAXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR-zLam67LH9NknQLJrY3NwtYho4JC9CtkthGI0vFTyKjnhx6R9yyh5g7QzD0g_aem_Dn52KWgE2AhePHalys5uaA)** - FREE
 - **[How I'd Learn AI & Machine Learning From Scratch🌟](https://github.com/EgeSoysal/awesome-ml-roadmap)** - FREE
+- **[The Roadmap for Mastering Language Models in 2025](https://machinelearningmastery.com/the-roadmap-for-mastering-language-models-in-2025/)** - FREE
 - **[10 AI Projects to Stand Out in Research Roles](https://amanxai.com/2026/12/04/10-ai-projects-to-stand-out-in-research-roles/?fbclid=IwY2xjawV_0eVleHRuA2FlbQIxMQBwZG9mAWJyaWQRMVF6dHFHdjBQZWtmSm9KSlFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfe9vZc2Kj_6qU-s-RrEOrrzIn4mPne7OxrsqSurbqZAsKitSYUP18wpaesLM_aem_3ngtYz-RA7Els2Je2zBnPw)** - FREE
 
 
